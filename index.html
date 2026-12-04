@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <title>Github Pages | Amiri</title>
+    <link rel="icon" type="image/png" sizes="24x24" href="assets/icons/24x24/white-line.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/180x180/white-line.png">
+    <link rel="stylesheet" href="assets/fonts.css">
+    <style>
+      :root {
+        /* Amiri’s Delta dark theme and raised navigation button tokens. */
+        color-scheme: dark;
+        --background: #000000;
+        --foreground: #ffffff;
+        --font-mono: "JetBrains Mono", monospace;
+        --font-weight-medium: 500;
+        --leading-display: 1.15;
+        --tracking-display: -0.055em;
+        --spacing-action: 3rem;
+        --spacing-navigation: 8rem;
+        --spacing-control-inline: 0.6rem;
+        --spacing-focus: 2px;
+        --spacing-focus-offset: 3px;
+        --spacing-press: 1px;
+        --shadow-panel: 5px 5px 0 rgb(255 255 255 / 26%);
+        --shadow-panel-pressed: 3px 3px 0 rgb(255 255 255 / 26%);
+        --duration-interface: 150ms;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        min-block-size: 100vh;
+        min-block-size: 100svh;
+        margin: 0;
+        background: var(--background);
+        color: var(--foreground);
+        font-family: var(--font-mono);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        min-inline-size: 0;
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 2.25rem;
+        font-weight: var(--font-weight-medium);
+        line-height: var(--leading-display);
+        letter-spacing: var(--tracking-display);
+        overflow-wrap: anywhere;
+      }
+
+      @media (min-width: 48rem) {
+        h1 {
+          font-size: 3rem;
+        }
+      }
+
+      .portfolio-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        min-block-size: var(--spacing-action);
+        min-inline-size: var(--spacing-navigation);
+        padding: var(--spacing-control-inline) 1rem;
+        border: 1px solid var(--foreground);
+        background: var(--background);
+        color: var(--foreground);
+        box-shadow: var(--shadow-panel);
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        text-decoration: none;
+        transition: translate var(--duration-interface) ease, box-shadow var(--duration-interface) ease;
+      }
+
+      .portfolio-link:is(:hover, :focus-visible) {
+        background: var(--foreground);
+        color: var(--background);
+      }
+
+      .portfolio-link:focus-visible {
+        outline: var(--spacing-focus) solid var(--foreground);
+        outline-offset: var(--spacing-focus-offset);
+      }
+
+      .portfolio-link:active {
+        translate: 0 var(--spacing-press);
+        box-shadow: var(--shadow-panel-pressed);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .portfolio-link {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="assets/icons/48x48/white-line.svg" width="48" height="48" alt="Amiri">
+      <h1>Github Pages</h1>
+      <a class="portfolio-link" href="https://amiri.cc/">back to portfolio</a>
+    </main>
+  </body>
+</html>
